@@ -9,7 +9,8 @@
   - [扩张状态观测器 (ESO)](controllor/ESO)
   - [卡尔曼滤波 (KF)](controllor/KF)
   - [模型预测控制 (MPC)](controllor/MPC)
-- **tool/** — 分析工具
+- **tool/** — 工具
   - [FFT 频谱分析](tool/FFT_analy.m)
   - [Simulink 扫频模型](tool/sweep_freq.slx)
   - [MAC 矩阵计算](tool/calc_MAC.m)
+  - [matlab 矩阵转化为C](tool/mat_matlab2C.m)
